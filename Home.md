@@ -39,7 +39,7 @@ const AnimalsRoute = require('./routes/animals.route.js');
 }());
 ```
 
-[Click here to read the MicroService's documentation.](rest/microService.md).
+[Click here to read the MicroService's documentation](https://github.com/guivic/fabric-node/wiki/MicroService).
 
 ### Route
 

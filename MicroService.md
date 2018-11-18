@@ -49,7 +49,7 @@ The ASync method that will be called before starting the app.
 const app = new MicroService({
     initMethod: async () => {
         const locales = await Locales.load();
-        logger.log('Locales loaded);
+        logger.log('Locales loaded');
     },
 });
 ```
